@@ -429,7 +429,7 @@ namespace DesertDrive
             sun.color = new Color(1f, 0.94f, 0.84f);
             sun.intensity = 1.15f;
             sun.shadows = LightShadows.Soft;
-            sun.shadowDistance = 160f;
+            QualitySettings.shadowDistance = 160f;
             sunGo.transform.rotation = Quaternion.Euler(52f, -38f, 0f);
             RenderSettings.fog = true;
             RenderSettings.fogMode = FogMode.Linear;
@@ -1410,7 +1410,7 @@ namespace DesertDrive
             int w = Mathf.RoundToInt(Screen.currentResolution.width * resScale);
             int h = Mathf.RoundToInt(Screen.currentResolution.height * resScale);
             Screen.SetResolution(Mathf.Max(640, w), Mathf.Max(360, h), true);
-            if (sun != null) sun.shadowDistance = resScale < 0.8f ? 95f : 160f;
+            QualitySettings.shadowDistance = resScale < 0.8f ? 95f : 160f;
         }
 
         // ---------- UI ----------
